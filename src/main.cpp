@@ -18,6 +18,7 @@
 int main(int argc, char** argv) {
 
     cxxopts::ParseResult argumentResult  = colorsys::programOptions(argc, argv);
+    colorsys::argumentTokenize(argumentResult);
 
 
     std::vector<int> inputColor = colorsys::inputSanity(argumentResult["input"].as<std::string>());
